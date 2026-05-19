@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { ChevronDown, Phone, Globe, Cpu } from 'lucide-react';
 import { qaData } from './data';
+import riftLogo from './assets/rift-logo.jpg';
+import zaloQr from './assets/zalo-qr.jpg';
 import './App.css';
 
 function App() {
@@ -19,16 +21,14 @@ function App() {
       {/* Header */}
       <header className="header">
         <div className="logo-container">
-          <div className="logo-icon">
-            <Cpu size={20} />
-          </div>
+          <img src={riftLogo} alt="RIFT Logo" style={{ width: '40px', height: 'auto', borderRadius: '8px', objectFit: 'cover' }} />
           <span className="logo-text">RIFT AI</span>
         </div>
         
         <div className="header-contact">
-          <a href="tel:0936635788" className="contact-button">
+          <a href="tel:0935635788" className="contact-button">
             <Phone size={16} />
-            <span>0936 635 788</span>
+            <span>0935 635 788</span>
           </a>
           <a href="https://dautucongngheai.vercel.app/" target="_blank" rel="noopener noreferrer" className="contact-button primary">
             <Globe size={16} />
@@ -79,9 +79,7 @@ function App() {
       <footer className="footer">
         <div className="footer-content">
           <div className="footer-logo">
-            <div className="logo-icon" style={{ width: '48px', height: '48px' }}>
-              <Cpu size={28} />
-            </div>
+            <img src={riftLogo} alt="RIFT Logo" style={{ width: '60px', height: 'auto', borderRadius: '12px', objectFit: 'cover' }} />
             <span className="footer-logo-text">RIFT AI TRADING</span>
           </div>
           
@@ -89,7 +87,7 @@ function App() {
             <div className="footer-contact-item">
               <Phone size={24} color="var(--accent-blue)" />
               <span>Hotline tư vấn</span>
-              <a href="tel:0936635788">0936 635 788</a>
+              <a href="tel:0935635788">0935 635 788</a>
             </div>
             
             <div className="footer-contact-item">
@@ -98,6 +96,11 @@ function App() {
               <a href="https://dautucongngheai.vercel.app/" target="_blank" rel="noopener noreferrer">
                 dautucongngheai.vercel.app
               </a>
+            </div>
+
+            <div className="footer-contact-item" style={{ marginTop: '-10px' }}>
+              <img src={zaloQr} alt="Zalo QR Code" style={{ width: '100px', height: '100px', borderRadius: '12px', border: '2px solid var(--glass-border)', background: 'white', padding: '4px' }} />
+              <span>Quét mã Zalo</span>
             </div>
           </div>
 
